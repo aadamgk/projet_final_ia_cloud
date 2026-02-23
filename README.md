@@ -28,8 +28,8 @@ Application de prédiction du prix médian de maisons en Californie, basée sur 
 
 | Service | Cloud | URL |
 |---------|-------|-----|
-| **Front Streamlit** | Google Cloud Run | https://streamlit-housing-827123125388.europe-west1.run.app |
-| **Back MCP FastAPI** | Heroku | https://ynov-adam-projetfinal.herokuapp.com |
+| **Front Streamlit** | Google Cloud Run | https://streamlit-housing-827123125388.europe-west1.run.app/ |
+| **Back MCP FastAPI** | Heroku | https://mcp-housing-4c6b71fda0e2.herokuapp.com/sse |
 | **MLflow Tracking** | Azure Web App | https://mlflow-adam-projetfinal-dycghkd4c7afdecc.francecentral-01.azurewebsites.net |
 | **Artifact Store** | Azure Blob Storage | mlaboratoryprojetfinal |
 | **LLM Ollama** | AWS EC2 | http://13.60.233.78:8080 |
