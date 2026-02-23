@@ -1,0 +1,6 @@
+fastmcp
+mlflow
+azure-storage-blob
+azure-identity
+numpy
+scikit-learn
